@@ -1,0 +1,10 @@
+{
+    "ValidLogin": {
+        "username": "student",
+        "password": "Password123"
+    },
+    "InvalidLogin": {
+        "username": "invalidUser",
+        "password": "invalidPassword"
+    }
+}
